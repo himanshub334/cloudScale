@@ -102,15 +102,9 @@ Copy `.env.example` to `.env.local`:
 cp .env.example .env.local
 ```
 
-Fill in:
 
-```env
-DATABASE_URL="postgresql://user:pass@host:5432/cloudscale?sslmode=require&pgbouncer=true"
-DIRECT_URL="postgresql://user:pass@host:5432/cloudscale?sslmode=require"
-JWT_SECRET="your-min-32-char-secret-here"
-```
 
-> **Neon tip:** Neon gives you both a pooled URL (use for `DATABASE_URL`) and a direct URL (use for `DIRECT_URL`).
+
 
 ### 3. Migrate & Seed
 
